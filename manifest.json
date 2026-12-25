@@ -1,0 +1,55 @@
+{
+ "id": "./index.html",
+ "name": "Vistoria — Visual Stories",
+ "short_name": "Vistoria",
+ "description": "Stories you can see, hear and feel: painted animated scenes, emotional music, narrated voices and choices. Designed by Dr. Vikas Khare and Dr. Monica Bhatia.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0d0b1e",
+ "theme_color": "#0d0b1e",
+ "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "books",
+  "entertainment",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "screenshot-wide.png",
+   "sizes": "1280x720",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "The Vistoria library"
+  },
+  {
+   "src": "screenshot-phone.png",
+   "sizes": "1080x1920",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Vistoria on a phone"
+  }
+ ]
+}
